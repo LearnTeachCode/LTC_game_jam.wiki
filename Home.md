@@ -1,5 +1,18 @@
 ## Game
 
+Color Defense (working title)
+
+Mechanic:
+
+You are a color block moving up a track, Rock Band Style. You have colors to choose from on your track. When you hit that color it changes you to that color. You are then immune to that color, which is important because you're being attacked from all sides (not on a track) by color blocks. You have to watch what's coming up to make sure you choose the right color. This is basically an endless runner / color match up / defense game.
+
+Your left hand operates 3 colors (RBG) and your right on the arrow-keys or mouse
+You can switch to any color at any time, or combine any two, or all 3 (white). All while dodging.
+The game throws a constant barrage of different color combinations, starting with primaries but moving on to combined colors as the game gets harder (edited)
+
+Art: 
+TBD
+
 ## Members
 * Michael (Dev - Mentor)
 * Ean (Architect - Mentor)
