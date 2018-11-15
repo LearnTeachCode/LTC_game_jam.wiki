@@ -34,4 +34,10 @@ All dates 7PM - 9PM unless otherwise announced.
 11/27
 11/29
 
+Pull Requests
+All PRs should correspond to a ticket. You should make a branch called $(initials)-$(ticket-number)-($desc)
+Example:
+mb-4-add-loading-logic
+
+PRs need to be reviewed by atleast one person before pushing to master, preferably one of the mentors.
 
