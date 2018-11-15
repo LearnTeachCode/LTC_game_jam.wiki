@@ -27,3 +27,11 @@ TBD
 * Roman - (Dev)
 * Edwin - (Dev)
 
+Meeting Dates
+All dates 7PM - 9PM unless otherwise announced.
+11/15 
+11/20
+11/27
+11/29
+
+
