@@ -1,7 +1,65 @@
-User Flow
+# User Flow
 
-Boot Logic -> Loader Logic -> Resource Management -> Game Start Logic -> Game Loop -> Game End
+## MVP
 
+This is what will be viewable to the user at any given state. 
+Loading Graphic -> Game Start -> Game Loop -> Game End
+
+## Loading Graphic
+Something to distract the user while we boot the game or load resources.
+
+## Game Start
+The game map is a black background with scattered barriers and color change fields. Character is frozen at the bottom. 
+
+## Game Start Logic
+?? (maybe a button, maybe just tap the screen?)
+
+# Game Loop
+Game map and character starts moving vertically and more fields appear. Character can move left to right only.
+If character hits color field, it changes to that color. If it hits barrier and it is the same color, it moves on. 
+
+# Game End
+Character hits a barrier of a different color. Points are calculated based on how long the user has been playing. Points are shown, game restarts to game start.
+
+## Data Models
+Neutral Fields (Background)
+Color Change Field (Scattered Squares)
+Barriers (Scattered Walls, Thin Rectangles)
+Character (Colored Circle)
+
+### Neutral Field
+   Design: Black fullscreen rectangle.
+   edge (number):  The edge of the map is continuously moving and represents the user's score. 
+
+## Color Change Fields
+   Design: RGB Square
+   location coordinates: Where on the screen it is at any time.
+   color: Which RGB color it is.
+
+## Barriers Fields
+   Design: Thin rectangle RGB barriers 
+   location coordinates: Where on the screen it is at any time.
+   color: Which RGB color it is.
+
+## Character
+   Design: Circle, RGB
+   location coordinates: Where on the screen it is at any time.
+   color: Which RGB color it is.
+   collision state: is it hitting anything else, if so, what?
+   is_alive: Still going?
+
+## V1
+
+Art:
+Replace placeholder shapes with real art.
+
+## V2
+
+Dev: 
+Add 2 color primary/secondary game logic.
+
+Art:
+Add art for 2 color scheme
 
 **Assets with attributes** 
 Neutral Field Map:
@@ -36,3 +94,7 @@ Neutral field (map), primary color fields and orange fields are safe now.
 
 **Game End**
 Game ends if character hits an unsafe zone.
+
+## V3
+
+??
