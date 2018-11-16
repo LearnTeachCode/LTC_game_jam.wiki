@@ -3,6 +3,7 @@
 ## MVP
 
 This is what will be viewable to the user at any given state. 
+
 ``Loading Graphic -> Game Start -> Game Loop -> Game End``
 
 ## Loading Graphic
