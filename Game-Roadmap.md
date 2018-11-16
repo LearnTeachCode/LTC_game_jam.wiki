@@ -4,7 +4,10 @@
 
 This is what will be viewable to the user at any given state. 
 
-``Loading Graphic -> Game Start -> Game Loop -> Game End``
+``Boot State - > Loading Graphic -> Game Start -> Game Loop -> Game End``
+
+## Boot State
+Loading in context information, user does not see anything.
 
 ## Loading Graphic
 Something to distract the user while we boot the game or load resources.
@@ -53,6 +56,9 @@ Character hits a barrier of a different color. Points are calculated based on ho
 
 Art:
 Replace placeholder shapes with real art.
+
+
+
 
 ## V2
 
