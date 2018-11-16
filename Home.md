@@ -10,6 +10,8 @@ Your left hand operates 3 colors (RBG) and your right on the arrow-keys or mouse
 You can switch to any color at any time, or combine any two, or all 3 (white). All while dodging.
 The game throws a constant barrage of different color combinations, starting with primaries but moving on to combined colors as the game gets harder (edited)
 
+Inspiration: (Snakes & Colors) https://www.youtube.com/watch?v=q-Q6gjULhds
+
 Art: 
 TBD
 
