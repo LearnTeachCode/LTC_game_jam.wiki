@@ -21,6 +21,7 @@ TBD
 * Michelle (PM - Mentor)
 * Hong (Dev - Mentor)
 * Dan (Tech Art - Mentor)
+* Eric - (Dev) 
 * Kaylie - (Art)
 * Greg - (Dev)
 * Matthew - (Dev)
@@ -28,7 +29,6 @@ TBD
 * Jensen - (Dev)
 * Jeremie - (Dev)
 * Nickon - (Dev) 
-* Eric - (Dev) 
 * Roman - (Dev)
 * Edwin - (Dev)
 
