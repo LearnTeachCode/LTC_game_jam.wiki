@@ -23,6 +23,7 @@ TBD
 * Dan (Tech Art - Mentor)
 * Eric - (Dev) 
 * Kaylie - (Art)
+* Hector - (Art)
 * Greg - (Dev)
 * Matthew - (Dev)
 * Marsha - (Dev & PM)
