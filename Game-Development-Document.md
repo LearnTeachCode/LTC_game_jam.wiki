@@ -42,7 +42,7 @@ Core game play is navigating vertical scrolling dungeon.  The character can move
 * Matching Full Blocks  +25
 * Matching Half Blocks +50
 * Matching Quarter Blocks +100
-* [Proposal] matching Color Forcer +50
+* [Proposal] matching Color Beam +50
 * [Proposal] color pickups + 10
 * [Proposal] (survivalBonus * totalSecondsPlayed)
 * [Proposal] ceil((matchingBlock.score * 0.10) * chainComboBonus)
@@ -60,7 +60,7 @@ Core game play is navigating vertical scrolling dungeon.  The character can move
     * In collision event must be added in current color slot
     * [proposal] increases torchLight size
     * [proposal] low score bonus on collision
-* Color Forcer
+* Color Beam
     * has no choice but to collide
     * [proposal] if color is matching than score bonus
     * [proposal] only effects combo chain if it’s matching
