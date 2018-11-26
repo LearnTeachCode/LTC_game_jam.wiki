@@ -93,6 +93,7 @@ Core game play is navigating vertical scrolling dungeon.  The character can move
         *  medium default scroolSpeed * 1 (no modifier)
         *  hard default difficulty scrollSpeed * 1.25
     *  difficulty effects the scrollSpeed
+    *  every 10 seconds the speed increases
 * scrollSpeed
     * should gradually increase as time goes on
 * torchLight
