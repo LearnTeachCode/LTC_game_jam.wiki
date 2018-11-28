@@ -1,10 +1,10 @@
 ## Game
 
-Color Defense (working title)
+Path Light
 
 Mechanic:
 
-You are a color block moving up a track, Rock Band Style. You have colors to choose from on your track. When you hit that color it changes you to that color. You are then immune to that color, which is important because you're being attacked from all sides (not on a track) by color blocks. You have to watch what's coming up to make sure you choose the right color. This is basically an endless runner / color match up / defense game.
+You are a color block moving up a vertical scrolling dungeon. You have colors to choose from on your track. When you hit that color it changes you to that color. You are then immune to that color, which is important because you're being attacked from all sides (not on a track) by color blocks. You have to watch what's coming up to make sure you choose the right color. This is basically an endless runner / color match up / defense game.
 
 Your left hand operates 3 colors (RBG) and your right on the arrow-keys or mouse
 You can switch to any color at any time, or combine any two, or all 3 (white). All while dodging.
@@ -49,5 +49,5 @@ If you forgot and already started working on master, you can declare a new branc
 
 Since pull requests need to be approved, if you need someone else's work immediately, just collaborate with them and merge with their branch. 
 
-PRs need to be reviewed by atleast one person before pushing to master, preferably one of the mentors.
+PRs need to be reviewed by at least one person before pushing to master, preferably one of the mentors.
 
