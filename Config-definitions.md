@@ -1,120 +1,115 @@
 default - information for when there is no game state
-        player: what the player is doing
-        score: the information about the score
-        debug: the information in a debug state
+- player: what the player is doing
+- score: the information about the score
+- debug: the information in a debug state
 
 loader - holds the information during the loading screen
-        x:  horizontal axis
-        y:  vertical axis
-        text: the words on the loading screen
-        font: the style of the words used
-        fill: color for the loading screen
-        logo: file extension of the asset
-        background: color behind everything
-        playerImage: the picture of the player
-           src: file extension for this asset
-           key: nickname
-        mapImage: the picture of the floor of the game
-           src: file extension for this asset
-           key: nickname
-        placeholder: the asset used to hold a spot for something when there isn't one
-           src: file extension for this asset
-           key: nickname
-        bgm: background music
-            mp3: file extension of the bgm
-            ogg: file extension of the bgm
-            label:  the nickname of the bgm
-        screenImg: screen image
-        loadValue:  
-        loadScreen: shows the information and details for the screen while loading
-            src: file extension for this asset
-            spriteLabel: label for the loadScreen
-            xPosition: horizontal axis
-            yPosition: vertical axis
-        loadText: shows the information for the text on the screen while loading
-            src: file extension for this asset
-            spriteLabel: label for this asset
-            xPosition: horizontal axis
-            yPosition: vertical axis
-        cursors: 
-        velocity: speed
+- x:  horizontal axis
+- y:  vertical axis
+- text: the words on the loading screen
+- font: the style of the words used
+- fill: color for the loading screen
+- logo: file extension of the asset
+- background: color behind everything
+- playerImage: the picture of the player
+  - src: file extension for this asset
+  - key: nickname
+- mapImage: the picture of the floor of the game
+  - src: file extension for this asset
+  - key: nickname
+- placeholder: the asset used to hold a spot for something when there isn't one
+  - src: file extension for this asset
+  - key: nickname
+- bgm: background music
+  - mp3: file extension of the bgm
+  - ogg: file extension of the bgm
+  - label:  the nickname of the bgm
+- screenImg: screen image
+- loadValue:  
+- loadScreen: shows the information and details for the screen while loading
+  - src: file extension for this asset
+  - spriteLabel: label for the loadScreen
+  - xPosition: horizontal axis
+  - yPosition: vertical axis
+- loadText: shows the information for the text on the screen while loading
+  - src: file extension for this asset
+  - spriteLabel: label for this asset
+  - xPosition: horizontal axis
+  - yPosition: vertical axis
+  - cursors: 
+  - velocity: speed
 
 init - details of the screen as the game starts
-        screenWidth: screen width
-        screenHeight: screen height
-        phoneWidth: phone screen width
-        phoneHeight: phone screen height
+- screenWidth: screen width
+- screenHeight: screen height
+- phoneWidth: phone screen width
+- phoneHeight: phone screen height
 
 boot - the information on the screen while the game is starting up
-        bootString : words seen during boot
-
-menuState - the game when the menu is showing
-   background - the background of the menu
-            xRegion: horizontal axis
-            yRegion: vertical axis
-            key: nickname
-            src: file extension for this asset
-   title -  the information about the title
-            xRegion: horizontal axis
-            yRegion: vertical axis
-            key: nickname
-            src: file extension for this asset
-   startButton - the information about the start button
-            xRegion: horizontal axis
-            yRegion: vertical axis
-            key: nickname
-            src: file extension for this asset
-            opacityCycleDurationInSeconds: 
-            tweenToTransparentProperties: 
-            tweenToOpaqueProperties: 
-            tweenToTransparentEasing: 
-            tweenToOpaqueEasing:
-
-   startButtonDots - the dots on either side of the start button
-            xRegion: horizontal axis
-            yRegion: vertical axis
-            key: nickname
-            src: file extension for this asset
+- bootString : words seen during boot
+- menuState - the game when the menu is showing
+  - background - the background of the menu
+    - xRegion: horizontal axis
+    - yRegion: vertical axis
+    - key: nickname
+    - src: file extension for this asset
+- title -  the information about the title
+  - xRegion: horizontal axis
+  - yRegion: vertical axis
+  - key: nickname
+  - src: file extension for this asset
+- startButton - the information about the start button
+  - xRegion: horizontal axis
+  - yRegion: vertical axis
+  - key: nickname
+  - src: file extension for this asset
+  - opacityCycleDurationInSeconds: 
+  - tweenToTransparentProperties: 
+  - tweenToOpaqueProperties: 
+  - tweenToTransparentEasing: 
+  - tweenToOpaqueEasing:
+- startButtonDots - the dots on either side of the start button
+  - xRegion: horizontal axis
+  - yRegion: vertical axis
+  - key: nickname
+  - src: file extension for this asset
 
 gameLoop - the loop of the game
-        xStartRegion: horizontal axis start point
-        yStartRegion: vertical axis start point
-        blocks - the individual tiles on the game map
-           full: 
-            half: 
-            quarter: 
+- xStartRegion: horizontal axis start point
+- yStartRegion: vertical axis start point
+- blocks - the individual tiles on the game map
+  - full: 
+  - half: 
+  - quarter: 
 
-neutralMap -
-        velocity: speed
-        mapsCount:
-        imgKey: nickname
-        imgSrc: file extension for this asset
+- neutralMap -
+  - velocity: speed
+  - mapsCount:
+  - imgKey: nickname
+  - imgSrc: file extension for this asset
   
-    gameOverState - information when the game is over
-        gameOverLabel: the area where the game over information is explained
-            xRegion: horizontal axis
-            yRegion: vertical axis
-            text: words for when the game is over
-            style: the design of the words
-                font: which type of letters used
-                fill: the color used
-       
-        finalScoreLabel: the area where the final score is shown
-            xRegion: horizontal axis
-            yRegion: vertical axis
-            text: words for the final score
-            style: the design of the words
-                font: which type of letters used
-                fill: the color used
-          
-        finalScoreText: information about the final score
-            xRegion: horizontal axis
-            yRegion: vertical axis
-            style: the design of the words
-                font: which type of letters used
-                fill: the color used
-           
-        restartButton: restart button
+gameOverState - information when the game is over
+- gameOverLabel: the area where the game over information is explained
+  - xRegion: horizontal axis
+  - yRegion: vertical axis
+  - text: words for when the game is over
+  - style: the design of the words
+  - font: which type of letters used
+  - fill: the color used
+- finalScoreLabel: the area where the final score is shown
+  - xRegion: horizontal axis
+  - yRegion: vertical axis
+  - text: words for the final score
+  - style: the design of the words
+  - font: which type of letters used
+  - fill: the color used
+- finalScoreText: information about the final score
+  - xRegion: horizontal axis
+  - yRegion: vertical axis
+  - style: the design of the words
+  - font: which type of letters used
+  - fill: the color used
+- restartButton: restart button
             xRegion: horizontal axis 
             yRegion: vertical axis
             key: nickname
